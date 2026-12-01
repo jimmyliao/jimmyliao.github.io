@@ -1,4 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Api on JimmyLiao</title><link>https://jimmyliao.net/zh/tags/api/</link><description>Recent content in Api on JimmyLiao</description><generator>Hugo</generator><language>zh</language><lastBuildDate>Mon, 16 Aug 2021 13:05:26 +0800</lastBuildDate><atom:link href="https://jimmyliao.net/zh/tags/api/index.xml" rel="self" type="application/rss+xml"/><item><title>Postman</title><link>https://jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</link><pubDate>Mon, 16 Aug 2021 13:05:26 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</guid><description>&lt;p>好陣子沒下載 Postman 來用，登入後打後原本 Workspace，怎麼還沒點開，但都還記得裡面的 req/res payload 格式？！🤓 😏
-(突然覺得 Postman AppIcon 好可愛)&lt;/p>
-&lt;p>&lt;img src="https://assets.getpostman.com/common-share/postman-platform-for-api-development-social-card.jpg" alt="">&lt;/p>
-&lt;p>Post: &lt;a href="https://www.facebook.com/SJLiao/posts/10158361487413367">https://www.facebook.com/SJLiao/posts/10158361487413367&lt;/a>&lt;/p></description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Api on JimmyLiao</title>
+    <link>https://blog.jimmyliao.net/zh/tags/api/</link>
+    <description>Recent content in Api on JimmyLiao</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <lastBuildDate>Mon, 16 Aug 2021 13:05:26 +0800</lastBuildDate>
+    <atom:link href="https://blog.jimmyliao.net/zh/tags/api/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Postman</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</link>
+      <pubDate>Mon, 16 Aug 2021 13:05:26 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</guid>
+      <description>&lt;p&gt;好陣子沒下載 Postman 來用，登入後打後原本 Workspace，怎麼還沒點開，但都還記得裡面的 req/res payload 格式？！🤓 😏&#xA;(突然覺得 Postman AppIcon 好可愛)&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://assets.getpostman.com/common-share/postman-platform-for-api-development-social-card.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Post: &lt;a href=&#34;https://www.facebook.com/SJLiao/posts/10158361487413367&#34;&gt;https://www.facebook.com/SJLiao/posts/10158361487413367&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

@@ -1,33 +1,292 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Articles on JimmyLiao</title><link>https://jimmyliao.net/zh/article/</link><description>Recent content in Articles on JimmyLiao</description><generator>Hugo</generator><language>zh</language><lastBuildDate>Wed, 11 Oct 2023 07:30:16 +0800</lastBuildDate><atom:link href="https://jimmyliao.net/zh/article/index.xml" rel="self" type="application/rss+xml"/><item><title>Running 2023-10-11</title><link>https://jimmyliao.net/zh/article/2023/2023-10/2023-10-11-running/</link><pubDate>Wed, 11 Oct 2023 07:30:16 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-10/2023-10-11-running/</guid><description>&lt;p>每次總是會拿起這本書作一切的開始，這次也不例外。&lt;/p></description></item><item><title>部落格定位</title><link>https://jimmyliao.net/zh/article/2023/2023-10/2023-10-11-blog-declaration/</link><pubDate>Wed, 11 Oct 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-10/2023-10-11-blog-declaration/</guid><description>&lt;p>自從 6 月初開始，就一直在思考怎麼將個人生活紀錄、筆記作比較好的規劃，這篇算是先就 2023 下半年開始之後的筆記系統作個簡單的說明。&lt;/p></description></item><item><title>在 Azure OpenAI Studio 使用你自己的資料集</title><link>https://jimmyliao.net/zh/article/2023/2023-06/2023-06-20-aoai-on-your-data/</link><pubDate>Mon, 19 Jun 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-06/2023-06-20-aoai-on-your-data/</guid><description>&lt;p>今天 Azure 推出了 &lt;a href="https://techcommunity.microsoft.com/t5/ai-cognitive-services-blog/introducing-azure-openai-service-on-your-data-in-public-preview/ba-p/3847000">Azure OpenAI Service On Your Data&lt;/a>，&lt;a href="https://learn.microsoft.com/en-us/azure/cognitive-services/openai/use-your-data-quickstart?tabs=command-line&amp;amp;pivots=programming-language-studio">官方說明文件&lt;/a> 也在幾小時前推出了。
-這次的介紹文會直接以一個自己準備的中文文件 (特斯拉車主手冊)作為範例。&lt;/p></description></item><item><title>解放大型語言模型的商業應用 - 概念</title><link>https://jimmyliao.net/zh/article/2023/2023-06/2023-06-17-dev-llm/</link><pubDate>Sat, 17 Jun 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-06/2023-06-17-dev-llm/</guid><description>&lt;p>目前大型語言模型的發展，已經從一開始 ChatGPT 讓人驚豔的生成式回答，開放了各種一般應用的無限可能，但是在導入大型語言模型至企業中實際產品的開發過程，還有很多需要考慮的問題，這篇文章會從概念上介紹幾個方式，讓大家可以更了解如何將大型語言模型導入企業的解決方案。&lt;/p>
-&lt;p>PS. The concept of this article is based on &lt;a href="https://www.linkedin.com/in/zong-lin-li-709021166/">Andy, Zong-Lin Li&lt;/a> comment.&lt;/p></description></item><item><title>使用 Redis Client - RedisInsight 管理 Azure Redis Cache</title><link>https://jimmyliao.net/zh/article/2023/2023-04/2023-04-30-azure-redis-client/</link><pubDate>Sun, 30 Apr 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-04/2023-04-30-azure-redis-client/</guid><description>&lt;p>最近需要利用 Azure Redis Enterprise 進行專案整合，但是發現原本在使用的 Another Redis Desktop Manager 怎麼設定都沒成功，找了一下，發現 Redis 官方有提供一個 Redis Client - &lt;a href="https://redis.com/redis-enterprise/redis-insight/">RedisInsight&lt;/a>，花了點時間設定之後，發現其實就是江湖一點訣，記錄一下，免得之後又忘記。&lt;/p></description></item><item><title>在 Azure Language Studio 使用 GPT 模型加速 Labeling 工作</title><link>https://jimmyliao.net/zh/article/2023/2023-03/2023-03-29-azure-lang-studio-ner-gpt/</link><pubDate>Wed, 29 Mar 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-03/2023-03-29-azure-lang-studio-ner-gpt/</guid><description>&lt;p>兩周前 Azure Language Studio 公告了一個預覽的新功能: &lt;a href="https://techcommunity.microsoft.com/t5/ai-cognitive-services-blog/accelerate-labelling-with-gpt-models-in-language-cognitive/ba-p/3769264">利用 GPT 模型來加速 Labeling 的過程&lt;/a>，我們就來試試看吧。&lt;/p>
-&lt;p>(P.S. 此功能目前是支援文字部分)&lt;/p></description></item><item><title>更換 Hugo 主題</title><link>https://jimmyliao.net/zh/article/2023/2023-03/2023-03-14-hugo-theme-bilberry/</link><pubDate>Tue, 14 Mar 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-03/2023-03-14-hugo-theme-bilberry/</guid><description>&lt;p>換個 Blog 的主題到 &lt;a href="https://github.com/Lednerb/bilberry-hugo-theme">BilBerry&lt;/a>，就此紀錄一下。&lt;/p></description></item><item><title>New Bing / Bing Chat 原來可以這樣用</title><link>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-24-bingchat/</link><pubDate>Fri, 24 Feb 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-24-bingchat/</guid><description>&lt;p>應該不少人拿到 New Bing / Bing Chat 的試用了吧，今天發現一個奇妙用法: 讓他讀網頁然後問問題。不多說，看示範影片吧。&lt;/p></description></item><item><title>Azure OpenAI Part 7: Azure 學習模組 OpenAI 服務簡介</title><link>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-16-aoai-training-module/</link><pubDate>Thu, 16 Feb 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-16-aoai-training-module/</guid><description>&lt;p>熱騰騰的 Azure OpenAI 服務簡介在 &lt;a href="https://learn.microsoft.com/en-us/training/">Microsoft Learn 課程模組&lt;/a> 上架囉! 以後是不是可以就直接先請聽眾自己看完這課程，然後我就快速切入主題。 XD&lt;/p>
-&lt;ul>
-&lt;li>
-&lt;p>英文版本連結在&lt;a href="https://learn.microsoft.com/en-us/training/modules/explore-azure-openai/">這裡&lt;/a>&lt;/p>
-&lt;/li>
-&lt;li>
-&lt;p>中文版本連結在&lt;a href="https://learn.microsoft.com/zh-tw/training/modules/explore-azure-openai/">這裡&lt;/a>&lt;/p>
-&lt;/li>
-&lt;/ul></description></item><item><title>Azure OpenAI Part 6: GPT-3 裡面的微調參數 - 溫度 (temperature)</title><link>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-12-openai-parameters/</link><pubDate>Sun, 12 Feb 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-12-openai-parameters/</guid><description>&lt;p>上週瞄到某個討論串的內容：(略 1000 字)&amp;hellip;「溫度真的有用嗎？」，覺得這個問題不如直接動手實驗看看，順便把結果分享一下。&lt;/p></description></item><item><title>Azure OpenAI Part 5: 從 OpenAI 收費與 Token 計算方式，看看 ChatGPT Plus 的收費合理嗎？</title><link>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-11-openai-pricing/</link><pubDate>Sat, 11 Feb 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-11-openai-pricing/</guid><description>&lt;p>今年 (2023) 二月一日時，OpenAI 推出 &lt;a href="https://openai.com/blog/chatgpt-plus/">ChatGPT Plus&lt;/a>，一個月 $20 USD。更在二月十日時推出台灣也可以加入 ChatGPT Plus(有誠意!)，到底這個價格是不是合理？這一篇就從 OpenAI 收費與 Token 計算方式，看看 ChatGPT Plus 的收費到底合不合理。&lt;/p></description></item><item><title>Azure OpenAI Part 4: Azure OpenAI 服務申請</title><link>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-01-azure-openai-intro/</link><pubDate>Wed, 01 Feb 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-02/2023-02-01-azure-openai-intro/</guid><description>&lt;p>隨著微軟官方新聞公告 &lt;a href="https://news.microsoft.com/zh-tw/azure-open-ai/">Azure OpenAI 正式推出 (general availability)&lt;/a>，越來越多人想知道如何申請 Azure OpenAI 服務。這篇分享一下我申請的心得。&lt;/p>
-&lt;p>&lt;strong>快速通道在這 =&amp;gt;&lt;/strong>：&lt;a href="https://aka.ms/oai/access">Azure OpenAI 服務申請&lt;/a>&lt;/p>
-&lt;p>(目前申請量很大，所以可能會有一段時間的等待時間，請耐心等待。)&lt;/p></description></item><item><title>Azure OpenAI Part 3: 當個 OpenAI 的詠唱者吧~</title><link>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-13-azure-openai-chat/</link><pubDate>Fri, 13 Jan 2023 02:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-13-azure-openai-chat/</guid><description>&lt;p>&lt;a href="https://jimmyliao.net/post/2023-01-11-azure-openai/">第一篇&lt;/a> 介紹 Azure OpenAI Studio (&lt;a href="https://oai.azure.com/portal">https://oai.azure.com/portal&lt;/a>) 可以快速部署 OpenAI Model 以及驗證. &lt;a href="https://jimmyliao.net/post/2023-01-11-azure-openai-code/">第二篇&lt;/a> 介紹如何使用程式碼 (Python) 與 OpenAI Model 互動 . 此篇會利用 Streamlit 這可以快速將 Python 轉成 Web App, 並且用 &lt;code>streamlit_chat&lt;/code> 呈現為 Chatbot 互動. 教練, 我終於學會 MS SQL 了 (咦?)&lt;/p></description></item><item><title>Azure OpenAI Part 2: Show me the code!</title><link>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai-code/</link><pubDate>Wed, 11 Jan 2023 02:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai-code/</guid><description>&lt;p>&lt;a href="https://jimmyliao.net/post/2023-01-11-azure-openai/">前一篇&lt;/a> 介紹了申請以及使用 Azure OpenAI Studio (&lt;a href="https://oai.azure.com/portal">https://oai.azure.com/portal&lt;/a>) 快速部署 Model 以及驗證. 這篇介紹如何使用 Python Code 整合進原本的應用程式.&lt;/p></description></item><item><title>Azure OpenAI Part 1: 初探 OpenAI Studio</title><link>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai/</link><pubDate>Wed, 11 Jan 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai/</guid><description>&lt;p>最近 OpenAI 因為 ChatGPT 引起更多的關注, 加上今天這個新聞 &lt;a href="https://technews.tw/2023/01/10/chatgpt-openai-microsoft/">傳微軟計劃向 OpenAI 投資 100 億美元&lt;/a>, 還有一年多之前這篇: &lt;a href="https://www.ithome.com.tw/news/147645">微軟新推Azure OpenAI服務，企業使用GPT-3的門檻更低了！&lt;/a>. 覺得可以介紹如何在 Azure 上結合 OpenAI 服務到原有的企業使用情境. 這篇主要是先介紹 Azure 上針對 OpenAI 管理的工具 : Azure OpenAI Studio (&lt;a href="https://oai.azure.com/portal%29">https://oai.azure.com/portal)&lt;/a>.&lt;/p></description></item><item><title>How to resolve numpy deprecation issue: AttributeError: module 'numpy' has no attribute 'str'. Did you mean: 'std'?</title><link>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-10-numpy/</link><pubDate>Tue, 10 Jan 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-10-numpy/</guid><description>&lt;p>最近準備 Model Training Code 的時候, 發現幾個禮拜前的 Code 居然 Failed. 才發現一直沒仔細看 Warninig message.&lt;/p>
-&lt;p>FutureWarning: In the future &lt;code>np.str&lt;/code> will be defined as the corresponding NumPy scalar. (This may have returned Python scalars in past versions.&lt;/p></description></item><item><title>Azure 的五十個小劇場...之 Kusto.Explorer: Desktop Application for Azure Data Explorer/ADX</title><link>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-05-kusto-explorer/</link><pubDate>Thu, 05 Jan 2023 02:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-05-kusto-explorer/</guid><description>&lt;p>According to &lt;a href="https://jimmyliao.net/post/2022-12-23-kusto-detective-agency/">previous post&lt;/a>, you can create a free adx/kusto cluster on &lt;a href="https://dataexplorer.azure.com/publicfreecluster">https://dataexplorer.azure.com/publicfreecluster&lt;/a>. Also, the &lt;a href="https://dataexplorer.azure.com">online ADX explorer&lt;/a> is good for beginner to start.&lt;/p>
-&lt;p>However the experimental KQL syntax only exists on your browser cache, cannot sharable, visualize, or versioning. I would like to introduce this desktop application to empower the data engineering performance.&lt;/p></description></item><item><title>How to custom your WSL distro name</title><link>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-05-wsl-custom-name/</link><pubDate>Thu, 05 Jan 2023 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2023/2023-01/2023-01-05-wsl-custom-name/</guid><description>&lt;p>There is no options of WSL command to achive this, I can only do with&amp;hellip;&lt;/p></description></item><item><title>利用 Apple Notes 輕鬆發布部落格</title><link>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-30-montaigne-io/</link><pubDate>Fri, 30 Dec 2022 03:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-30-montaigne-io/</guid><description>&lt;p>一直覺得對於沒有基本網站網站操作的人來說，使用 Hugo 這種 blogging system 有一定的上手難度， Wordpress 又太依賴網頁服務，萬一哪天服務收起來又要考慮搬移問題。而且最近我考慮的反而是數位遺產這件事情，如何能讓接手的人在沒有一定電腦程度也能快速接下筆記(？)的傳承。&lt;/p>
-&lt;p>聽到 &lt;a href="https://montaigne.io/">montaigne.io&lt;/a> 這個服務是從 Fred Jame 在 Facebook 上的 &lt;a href="https://www.facebook.com/thefredjame/posts/pfbid035KvoBxW9rXsq4fEYRDhmz8amWQJkeJYkZkwSgV2E4gyLLc9GHcbdvELn3iRxWL7bl">分享&lt;/a> 看到，這種把筆電/手機 App 直接發布成 Blog，又可以保留原本內部筆記系統，作為個人知識系統的某一部分延伸也算是不錯？&lt;/p>
-&lt;p>基本上照著官網說明，無腦設定四個步驟就完成。&lt;/p></description></item><item><title>解決 WSL help prompt 出現自動翻譯的問題</title><link>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-30-resolve-window-cmd-language/</link><pubDate>Fri, 30 Dec 2022 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-30-resolve-window-cmd-language/</guid><description>&lt;p>這幾天在 Windows 上面跟 Terminal 和 WSL 套交情，昨天踩了這個&lt;a href="https://jimmyliao.net/post/2022-12-25-windows-command-prompt/">地雷&lt;/a>。後來發現一個 workaround。&lt;/p>
-&lt;p>然後突然發現 Terminal/Powershell 何時開始有內建 Tab 功能了？&lt;/p></description></item><item><title>Windows Prompt 語系問題 -- 更新：是 WSL 語系問題</title><link>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-25-windows-command-prompt-copy/</link><pubDate>Sun, 25 Dec 2022 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-25-windows-command-prompt-copy/</guid><description>&lt;p>有人知道怎麼解這個奇妙問題嗎？ -.-&lt;/p>
-&lt;p>更新：是 WSL 語系問題 Orz&lt;/p>
-&lt;p>&lt;a href="https://github.com/microsoft/WSL/issues/8857">https://github.com/microsoft/WSL/issues/8857&lt;/a>&lt;/p></description></item><item><title>Obsidian (五百日) - Day of Obsidian</title><link>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-23-obsidian-day500/</link><pubDate>Fri, 23 Dec 2022 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-23-obsidian-day500/</guid><description>&lt;p>從開始知道 Obsidian 到陸陸續續的使用, 大約快 2 年了. 除了筆記之間的關聯的方便, 目前覺得持續會使用的有這幾個.&lt;/p></description></item><item><title>Azure 的五十個小劇場...之 Kusto Detective Agency 2022</title><link>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-23-kusto-detective-agency/</link><pubDate>Fri, 23 Dec 2022 00:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-23-kusto-detective-agency/</guid><description>&lt;p>之前的案子接觸了 Azure Data Explorer 跟 SDK 開發，想說把之前理解的整理一下，發現這個有趣的 Challenge ，透過案例方式熟悉跟釐清基本的 KQL 觀念。
-(先預告一下，接下來會講如何用 SDK 開發。)&lt;/p></description></item><item><title>目前在 Windows 環境下的工具清單</title><link>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-02-windows-env/</link><pubDate>Fri, 02 Dec 2022 00:18:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-12/2022-12-02-windows-env/</guid><description>&lt;p>身為數十年的 Linux user / Command 派系，在 Windows 環境下的工具清單。&lt;/p></description></item><item><title>Azure 的五十個小劇場...之 用 Colab 透過 Azure ML SDK (v1) submit job</title><link>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-29-aml-sdk-v1-job/</link><pubDate>Tue, 29 Nov 2022 00:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-29-aml-sdk-v1-job/</guid><description>&lt;p>底下透過 SDK v1 的 ScriptRunConfig，來 Submit 一個 training job。另外也透過 Colab 的環境展示一下快速整合 AML SDK。&lt;/p></description></item><item><title>解決更新到 macOS Monterery 之後 VIM 9.0 出現 YouCompleteMe unavailable 的問題</title><link>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-28-macos-vim/</link><pubDate>Mon, 28 Nov 2022 08:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-28-macos-vim/</guid><description>&lt;p>久久沒打開 macbook，想說更新到 12.6.1 可以再度撐一陣子，沒想到打開 VIM 時出現&lt;/p>
-&lt;div class="highlight">&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">&lt;code class="language-bash" data-lang="bash">&lt;span style="display:flex;">&lt;span>&amp;gt; vim
-&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>YouCompleteMe unavailable: requires Vim compiled with Python &lt;span style="color:#f92672">(&lt;/span>2.7.1+ or 3.5.1+&lt;span style="color:#f92672">)&lt;/span> support.
-&lt;/span>&lt;/span>&lt;span style="display:flex;">&lt;span>Press ENTER or type command to &lt;span style="color:#66d9ef">continue&lt;/span>
-&lt;/span>&lt;/span>&lt;/code>&lt;/pre>&lt;/div></description></item><item><title>Azure 的五十個小劇場...之 Azure ML SDK 版本檢查</title><link>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-25-aml-check-sdk-ver/</link><pubDate>Fri, 25 Nov 2022 08:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-25-aml-check-sdk-ver/</guid><description>&lt;p>Azure ML SDK 兩個版本共存，就寫個檢查版號當作 Azure 學習筆記開頭吧。&lt;/p></description></item><item><title>Restart the blogging</title><link>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-20-restart-blogging/</link><pubDate>Sun, 20 Nov 2022 08:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-11/2022-11-20-restart-blogging/</guid><description>&lt;p>提醒自己每一陣子就要寫點東西.&lt;/p></description></item><item><title>Running 2022-05-05</title><link>https://jimmyliao.net/zh/article/2022/2022-05/2022-05-05-running/</link><pubDate>Thu, 05 May 2022 08:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-05/2022-05-05-running/</guid><description>&lt;p>好久沒烘豆。&lt;/p></description></item><item><title>Running 2022-05-01</title><link>https://jimmyliao.net/zh/article/2022/2022-05/2022-05-01-running/</link><pubDate>Sun, 01 May 2022 08:40:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-05/2022-05-01-running/</guid><description>&lt;p>今天純當走路工賺錢。&lt;/p></description></item><item><title>Running 2022-04-30</title><link>https://jimmyliao.net/zh/article/2022/2022-04/2022-04-30-running/</link><pubDate>Sat, 30 Apr 2022 14:12:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-04/2022-04-30-running/</guid><description>&lt;p>跑步完陪小哲打個球。&lt;/p></description></item><item><title>Running 2022-04-29</title><link>https://jimmyliao.net/zh/article/2022/2022-04/2022-04-29-running/</link><pubDate>Fri, 29 Apr 2022 17:16:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2022/2022-04/2022-04-29-running/</guid><description>&lt;p>今早跑完步趕回家開會，下午沒事再補一下 10k。&lt;/p></description></item><item><title>Amazon EC2 AMI Locator for Ubuntu</title><link>https://jimmyliao.net/zh/article/2021/2021-11/2021-11-16-ami-id-locate/</link><pubDate>Tue, 16 Nov 2021 22:10:36 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-11/2021-11-16-ami-id-locate/</guid><description>&lt;p>今天在找對應的 Ubuntu 官方支援 EC2 的 AMI-ID，記錄一下找的方式。&lt;/p></description></item><item><title>Using Crane to Build Custom Image part 2: Update Keras version of TF 2.4.1 Notebook</title><link>https://jimmyliao.net/zh/article/2021/2021-11/2021-11-13-crane-tf241/</link><pubDate>Sat, 13 Nov 2021 23:30:28 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-11/2021-11-13-crane-tf241/</guid><description>&lt;p>&lt;strong>中文版&lt;/strong>&lt;/p>
-&lt;p>&lt;a href="https://jimmyliao.net/post/2021-11-12-crane-oneclick/">前一篇&lt;/a> 已經介紹如何設定好 Crane 並且成功驗證可以客製一個 Docker Image，這一篇會透過一個使用 PrimeHub 的實際案例：如何從原有的 TensorFlow &lt;a href="https://docs.primehub.io/docs/guide_manual/images-list">2.4.1 Notebook Image&lt;/a> (裡面包括 Keras 2.3.1)，更新 Keras 版本到較新的版本 &lt;a href="https://pypi.org/project/keras/2.4.3/">2.4.3&lt;/a>。&lt;/p></description></item><item><title>HOWTO: connect to remote 1-click PrimeHub</title><link>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-24-primehub-oneclick/</link><pubDate>Fri, 24 Sep 2021 23:35:28 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-24-primehub-oneclick/</guid><description>&lt;p>&lt;strong>How to connect to remote &lt;a href="https://one.primehub.io">1-click PrimeHub&lt;/a> instance&lt;/strong>&lt;/p></description></item><item><title>居家運動-深蹲+棒式</title><link>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-11-plank/</link><pubDate>Sat, 11 Sep 2021 15:20:28 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-11-plank/</guid><description>&lt;p>&lt;strong>看看用這種方式記錄的習慣，能維持多久&lt;/strong>&lt;/p></description></item><item><title>Logitech M575 軌跡球滑鼠入手</title><link>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-07-m575/</link><pubDate>Tue, 07 Sep 2021 17:10:28 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-07-m575/</guid><description>&lt;p>&lt;strong>用習慣中指＋無名指控制的軌跡球 (ELECOM DEFT PRO), 再用 M575 會有種錯亂感.&lt;/strong>&lt;/p>
-&lt;p>不過 M575 的靜音捲動超讚, 這才對嘛.&lt;/p>
-&lt;p>&lt;img src="https://jimmyliao.net/images/2021-09-07-m575.jpeg" alt="">&lt;/p></description></item><item><title>如何連到遠端的 MicroK8s 並用 K9S monitoring</title><link>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-01-k9s-microk8s/</link><pubDate>Thu, 02 Sep 2021 22:47:55 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-09/2021-09-01-k9s-microk8s/</guid><description>&lt;p>&lt;strong>如何連到遠端的 MicroK8s 並用 K9S 快快樂樂的管理 Kubernetes&lt;/strong>&lt;/p>
-&lt;p>使用 kubectl command 管理 Kubernetes Cluter 為工程師基本技能，用久了自然而然就想找些更適合習慣 Terminal 操作但又想有點 hacky 的介面，從強者同事分享的工具集才發現根本是超讚的東西阿！&lt;/p></description></item><item><title>Be Positive</title><link>https://jimmyliao.net/zh/article/2021/2021-08/2021-08-25-be-positive/</link><pubDate>Wed, 25 Aug 2021 22:10:53 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-08/2021-08-25-be-positive/</guid><description>&lt;p>&lt;strong>最近累積不少事情，很多觀察到的人事物必須忍住不說，那就說說令人開心的部分好了。&lt;/strong>&lt;/p></description></item><item><title>Postman</title><link>https://jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</link><pubDate>Mon, 16 Aug 2021 13:05:26 +0800</pubDate><guid>https://jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</guid><description>&lt;p>好陣子沒下載 Postman 來用，登入後打後原本 Workspace，怎麼還沒點開，但都還記得裡面的 req/res payload 格式？！🤓 😏
-(突然覺得 Postman AppIcon 好可愛)&lt;/p>
-&lt;p>&lt;img src="https://assets.getpostman.com/common-share/postman-platform-for-api-development-social-card.jpg" alt="">&lt;/p>
-&lt;p>Post: &lt;a href="https://www.facebook.com/SJLiao/posts/10158361487413367">https://www.facebook.com/SJLiao/posts/10158361487413367&lt;/a>&lt;/p></description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Articles on JimmyLiao</title>
+    <link>https://blog.jimmyliao.net/zh/article/</link>
+    <description>Recent content in Articles on JimmyLiao</description>
+    <generator>Hugo</generator>
+    <language>zh</language>
+    <lastBuildDate>Wed, 11 Oct 2023 07:30:16 +0800</lastBuildDate>
+    <atom:link href="https://blog.jimmyliao.net/zh/article/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Running 2023-10-11</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-10/2023-10-11-running/</link>
+      <pubDate>Wed, 11 Oct 2023 07:30:16 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-10/2023-10-11-running/</guid>
+      <description>&lt;p&gt;每次總是會拿起這本書作一切的開始，這次也不例外。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>部落格定位</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-10/2023-10-11-blog-declaration/</link>
+      <pubDate>Wed, 11 Oct 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-10/2023-10-11-blog-declaration/</guid>
+      <description>&lt;p&gt;自從 6 月初開始，就一直在思考怎麼將個人生活紀錄、筆記作比較好的規劃，這篇算是先就 2023 下半年開始之後的筆記系統作個簡單的說明。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>在 Azure OpenAI Studio 使用你自己的資料集</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-06/2023-06-20-aoai-on-your-data/</link>
+      <pubDate>Mon, 19 Jun 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-06/2023-06-20-aoai-on-your-data/</guid>
+      <description>&lt;p&gt;今天 Azure 推出了 &lt;a href=&#34;https://techcommunity.microsoft.com/t5/ai-cognitive-services-blog/introducing-azure-openai-service-on-your-data-in-public-preview/ba-p/3847000&#34;&gt;Azure OpenAI Service On Your Data&lt;/a&gt;，&lt;a href=&#34;https://learn.microsoft.com/en-us/azure/cognitive-services/openai/use-your-data-quickstart?tabs=command-line&amp;amp;pivots=programming-language-studio&#34;&gt;官方說明文件&lt;/a&gt; 也在幾小時前推出了。&#xA;這次的介紹文會直接以一個自己準備的中文文件 (特斯拉車主手冊)作為範例。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>解放大型語言模型的商業應用 - 概念</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-06/2023-06-17-dev-llm/</link>
+      <pubDate>Sat, 17 Jun 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-06/2023-06-17-dev-llm/</guid>
+      <description>&lt;p&gt;目前大型語言模型的發展，已經從一開始 ChatGPT 讓人驚豔的生成式回答，開放了各種一般應用的無限可能，但是在導入大型語言模型至企業中實際產品的開發過程，還有很多需要考慮的問題，這篇文章會從概念上介紹幾個方式，讓大家可以更了解如何將大型語言模型導入企業的解決方案。&lt;/p&gt;&#xA;&lt;p&gt;PS. The concept of this article is based on &lt;a href=&#34;https://www.linkedin.com/in/zong-lin-li-709021166/&#34;&gt;Andy, Zong-Lin Li&lt;/a&gt; comment.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>使用 Redis Client - RedisInsight 管理 Azure Redis Cache</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-04/2023-04-30-azure-redis-client/</link>
+      <pubDate>Sun, 30 Apr 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-04/2023-04-30-azure-redis-client/</guid>
+      <description>&lt;p&gt;最近需要利用 Azure Redis Enterprise 進行專案整合，但是發現原本在使用的 Another Redis Desktop Manager 怎麼設定都沒成功，找了一下，發現 Redis 官方有提供一個 Redis Client - &lt;a href=&#34;https://redis.com/redis-enterprise/redis-insight/&#34;&gt;RedisInsight&lt;/a&gt;，花了點時間設定之後，發現其實就是江湖一點訣，記錄一下，免得之後又忘記。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>在 Azure Language Studio 使用 GPT 模型加速 Labeling 工作</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-03/2023-03-29-azure-lang-studio-ner-gpt/</link>
+      <pubDate>Wed, 29 Mar 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-03/2023-03-29-azure-lang-studio-ner-gpt/</guid>
+      <description>&lt;p&gt;兩周前 Azure Language Studio 公告了一個預覽的新功能: &lt;a href=&#34;https://techcommunity.microsoft.com/t5/ai-cognitive-services-blog/accelerate-labelling-with-gpt-models-in-language-cognitive/ba-p/3769264&#34;&gt;利用 GPT 模型來加速 Labeling 的過程&lt;/a&gt;，我們就來試試看吧。&lt;/p&gt;&#xA;&lt;p&gt;(P.S. 此功能目前是支援文字部分)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>更換 Hugo 主題</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-03/2023-03-14-hugo-theme-bilberry/</link>
+      <pubDate>Tue, 14 Mar 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-03/2023-03-14-hugo-theme-bilberry/</guid>
+      <description>&lt;p&gt;換個 Blog 的主題到 &lt;a href=&#34;https://github.com/Lednerb/bilberry-hugo-theme&#34;&gt;BilBerry&lt;/a&gt;，就此紀錄一下。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>New Bing / Bing Chat 原來可以這樣用</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-24-bingchat/</link>
+      <pubDate>Fri, 24 Feb 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-24-bingchat/</guid>
+      <description>&lt;p&gt;應該不少人拿到 New Bing / Bing Chat 的試用了吧，今天發現一個奇妙用法: 讓他讀網頁然後問問題。不多說，看示範影片吧。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 7: Azure 學習模組 OpenAI 服務簡介</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-16-aoai-training-module/</link>
+      <pubDate>Thu, 16 Feb 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-16-aoai-training-module/</guid>
+      <description>&lt;p&gt;熱騰騰的 Azure OpenAI 服務簡介在 &lt;a href=&#34;https://learn.microsoft.com/en-us/training/&#34;&gt;Microsoft Learn 課程模組&lt;/a&gt; 上架囉! 以後是不是可以就直接先請聽眾自己看完這課程，然後我就快速切入主題。 XD&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;英文版本連結在&lt;a href=&#34;https://learn.microsoft.com/en-us/training/modules/explore-azure-openai/&#34;&gt;這裡&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;中文版本連結在&lt;a href=&#34;https://learn.microsoft.com/zh-tw/training/modules/explore-azure-openai/&#34;&gt;這裡&lt;/a&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 6: GPT-3 裡面的微調參數 - 溫度 (temperature)</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-12-openai-parameters/</link>
+      <pubDate>Sun, 12 Feb 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-12-openai-parameters/</guid>
+      <description>&lt;p&gt;上週瞄到某個討論串的內容：(略 1000 字)&amp;hellip;「溫度真的有用嗎？」，覺得這個問題不如直接動手實驗看看，順便把結果分享一下。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 5: 從 OpenAI 收費與 Token 計算方式，看看 ChatGPT Plus 的收費合理嗎？</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-11-openai-pricing/</link>
+      <pubDate>Sat, 11 Feb 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-11-openai-pricing/</guid>
+      <description>&lt;p&gt;今年 (2023) 二月一日時，OpenAI 推出 &lt;a href=&#34;https://openai.com/blog/chatgpt-plus/&#34;&gt;ChatGPT Plus&lt;/a&gt;，一個月 $20 USD。更在二月十日時推出台灣也可以加入 ChatGPT Plus(有誠意!)，到底這個價格是不是合理？這一篇就從 OpenAI 收費與 Token 計算方式，看看 ChatGPT Plus 的收費到底合不合理。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 4: Azure OpenAI 服務申請</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-01-azure-openai-intro/</link>
+      <pubDate>Wed, 01 Feb 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-02/2023-02-01-azure-openai-intro/</guid>
+      <description>&lt;p&gt;隨著微軟官方新聞公告 &lt;a href=&#34;https://news.microsoft.com/zh-tw/azure-open-ai/&#34;&gt;Azure OpenAI 正式推出 (general availability)&lt;/a&gt;，越來越多人想知道如何申請 Azure OpenAI 服務。這篇分享一下我申請的心得。&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;快速通道在這 =&amp;gt;&lt;/strong&gt;：&lt;a href=&#34;https://aka.ms/oai/access&#34;&gt;Azure OpenAI 服務申請&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;(目前申請量很大，所以可能會有一段時間的等待時間，請耐心等待。)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 3: 當個 OpenAI 的詠唱者吧~</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-13-azure-openai-chat/</link>
+      <pubDate>Fri, 13 Jan 2023 02:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-13-azure-openai-chat/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://jimmyliao.net/post/2023-01-11-azure-openai/&#34;&gt;第一篇&lt;/a&gt; 介紹 Azure OpenAI Studio (&lt;a href=&#34;https://oai.azure.com/portal&#34;&gt;https://oai.azure.com/portal&lt;/a&gt;) 可以快速部署 OpenAI Model 以及驗證. &lt;a href=&#34;https://jimmyliao.net/post/2023-01-11-azure-openai-code/&#34;&gt;第二篇&lt;/a&gt; 介紹如何使用程式碼 (Python) 與 OpenAI Model 互動 . 此篇會利用 Streamlit 這可以快速將 Python 轉成 Web App, 並且用 &lt;code&gt;streamlit_chat&lt;/code&gt; 呈現為 Chatbot 互動. 教練, 我終於學會 MS SQL 了 (咦?)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 2: Show me the code!</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai-code/</link>
+      <pubDate>Wed, 11 Jan 2023 02:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai-code/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://jimmyliao.net/post/2023-01-11-azure-openai/&#34;&gt;前一篇&lt;/a&gt; 介紹了申請以及使用 Azure OpenAI Studio (&lt;a href=&#34;https://oai.azure.com/portal&#34;&gt;https://oai.azure.com/portal&lt;/a&gt;) 快速部署 Model 以及驗證. 這篇介紹如何使用 Python Code 整合進原本的應用程式.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure OpenAI Part 1: 初探 OpenAI Studio</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai/</link>
+      <pubDate>Wed, 11 Jan 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-11-azure-openai/</guid>
+      <description>&lt;p&gt;最近 OpenAI 因為 ChatGPT 引起更多的關注, 加上今天這個新聞 &lt;a href=&#34;https://technews.tw/2023/01/10/chatgpt-openai-microsoft/&#34;&gt;傳微軟計劃向 OpenAI 投資 100 億美元&lt;/a&gt;, 還有一年多之前這篇: &lt;a href=&#34;https://www.ithome.com.tw/news/147645&#34;&gt;微軟新推Azure OpenAI服務，企業使用GPT-3的門檻更低了！&lt;/a&gt;. 覺得可以介紹如何在 Azure 上結合 OpenAI 服務到原有的企業使用情境. 這篇主要是先介紹 Azure 上針對 OpenAI 管理的工具 : Azure OpenAI Studio (&lt;a href=&#34;https://oai.azure.com/portal%29&#34;&gt;https://oai.azure.com/portal)&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to resolve numpy deprecation issue: AttributeError: module &#39;numpy&#39; has no attribute &#39;str&#39;. Did you mean: &#39;std&#39;?</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-10-numpy/</link>
+      <pubDate>Tue, 10 Jan 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-10-numpy/</guid>
+      <description>&lt;p&gt;最近準備 Model Training Code 的時候, 發現幾個禮拜前的 Code 居然 Failed. 才發現一直沒仔細看 Warninig message.&lt;/p&gt;&#xA;&lt;p&gt;FutureWarning: In the future &lt;code&gt;np.str&lt;/code&gt; will be defined as the corresponding NumPy scalar.  (This may have returned Python scalars in past versions.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure 的五十個小劇場...之 Kusto.Explorer: Desktop Application for Azure Data Explorer/ADX</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-05-kusto-explorer/</link>
+      <pubDate>Thu, 05 Jan 2023 02:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-05-kusto-explorer/</guid>
+      <description>&lt;p&gt;According to &lt;a href=&#34;https://jimmyliao.net/post/2022-12-23-kusto-detective-agency/&#34;&gt;previous post&lt;/a&gt;, you can create a free adx/kusto cluster on &lt;a href=&#34;https://dataexplorer.azure.com/publicfreecluster&#34;&gt;https://dataexplorer.azure.com/publicfreecluster&lt;/a&gt;. Also, the &lt;a href=&#34;https://dataexplorer.azure.com&#34;&gt;online ADX explorer&lt;/a&gt; is good for beginner to start.&lt;/p&gt;&#xA;&lt;p&gt;However the experimental KQL syntax only exists on your browser cache, cannot sharable, visualize, or versioning. I would like to introduce this desktop application to empower the data engineering performance.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>How to custom your WSL distro name</title>
+      <link>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-05-wsl-custom-name/</link>
+      <pubDate>Thu, 05 Jan 2023 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2023/2023-01/2023-01-05-wsl-custom-name/</guid>
+      <description>&lt;p&gt;There is no options of WSL command to achive this, I can only do with&amp;hellip;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>利用 Apple Notes 輕鬆發布部落格</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-30-montaigne-io/</link>
+      <pubDate>Fri, 30 Dec 2022 03:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-30-montaigne-io/</guid>
+      <description>&lt;p&gt;一直覺得對於沒有基本網站網站操作的人來說，使用 Hugo 這種 blogging system 有一定的上手難度， Wordpress 又太依賴網頁服務，萬一哪天服務收起來又要考慮搬移問題。而且最近我考慮的反而是數位遺產這件事情，如何能讓接手的人在沒有一定電腦程度也能快速接下筆記(？)的傳承。&lt;/p&gt;&#xA;&lt;p&gt;聽到 &lt;a href=&#34;https://montaigne.io/&#34;&gt;montaigne.io&lt;/a&gt; 這個服務是從 Fred Jame 在 Facebook 上的 &lt;a href=&#34;https://www.facebook.com/thefredjame/posts/pfbid035KvoBxW9rXsq4fEYRDhmz8amWQJkeJYkZkwSgV2E4gyLLc9GHcbdvELn3iRxWL7bl&#34;&gt;分享&lt;/a&gt; 看到，這種把筆電/手機 App 直接發布成 Blog，又可以保留原本內部筆記系統，作為個人知識系統的某一部分延伸也算是不錯？&lt;/p&gt;&#xA;&lt;p&gt;基本上照著官網說明，無腦設定四個步驟就完成。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>解決 WSL help prompt 出現自動翻譯的問題</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-30-resolve-window-cmd-language/</link>
+      <pubDate>Fri, 30 Dec 2022 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-30-resolve-window-cmd-language/</guid>
+      <description>&lt;p&gt;這幾天在 Windows 上面跟 Terminal 和 WSL 套交情，昨天踩了這個&lt;a href=&#34;https://jimmyliao.net/post/2022-12-25-windows-command-prompt/&#34;&gt;地雷&lt;/a&gt;。後來發現一個 workaround。&lt;/p&gt;&#xA;&lt;p&gt;然後突然發現 Terminal/Powershell 何時開始有內建 Tab 功能了？&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Windows Prompt 語系問題 -- 更新：是 WSL 語系問題</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-25-windows-command-prompt-copy/</link>
+      <pubDate>Sun, 25 Dec 2022 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-25-windows-command-prompt-copy/</guid>
+      <description>&lt;p&gt;有人知道怎麼解這個奇妙問題嗎？ -.-&lt;/p&gt;&#xA;&lt;p&gt;更新：是 WSL 語系問題 Orz&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://github.com/microsoft/WSL/issues/8857&#34;&gt;https://github.com/microsoft/WSL/issues/8857&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Obsidian (五百日) - Day of Obsidian</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-23-obsidian-day500/</link>
+      <pubDate>Fri, 23 Dec 2022 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-23-obsidian-day500/</guid>
+      <description>&lt;p&gt;從開始知道 Obsidian 到陸陸續續的使用, 大約快 2 年了. 除了筆記之間的關聯的方便, 目前覺得持續會使用的有這幾個.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure 的五十個小劇場...之 Kusto Detective Agency 2022</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-23-kusto-detective-agency/</link>
+      <pubDate>Fri, 23 Dec 2022 00:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-23-kusto-detective-agency/</guid>
+      <description>&lt;p&gt;之前的案子接觸了 Azure Data Explorer 跟 SDK 開發，想說把之前理解的整理一下，發現這個有趣的 Challenge ，透過案例方式熟悉跟釐清基本的 KQL 觀念。&#xA;(先預告一下，接下來會講如何用 SDK 開發。)&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>目前在 Windows 環境下的工具清單</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-02-windows-env/</link>
+      <pubDate>Fri, 02 Dec 2022 00:18:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-12/2022-12-02-windows-env/</guid>
+      <description>&lt;p&gt;身為數十年的 Linux user / Command 派系，在 Windows 環境下的工具清單。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Azure 的五十個小劇場...之 用 Colab 透過 Azure ML SDK (v1) submit job</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-29-aml-sdk-v1-job/</link>
+      <pubDate>Tue, 29 Nov 2022 00:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-29-aml-sdk-v1-job/</guid>
+      <description>&lt;p&gt;底下透過 SDK v1 的 ScriptRunConfig，來 Submit 一個 training job。另外也透過 Colab 的環境展示一下快速整合 AML SDK。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>解決更新到 macOS Monterery 之後 VIM 9.0 出現 YouCompleteMe unavailable 的問題</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-28-macos-vim/</link>
+      <pubDate>Mon, 28 Nov 2022 08:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-28-macos-vim/</guid>
+      <description>&lt;p&gt;久久沒打開 macbook，想說更新到 12.6.1 可以再度撐一陣子，沒想到打開 VIM 時出現&lt;/p&gt;&#xA;&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&amp;gt; vim&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;YouCompleteMe unavailable: requires Vim compiled with Python &lt;span style=&#34;color:#f92672&#34;&gt;(&lt;/span&gt;2.7.1+ or 3.5.1+&lt;span style=&#34;color:#f92672&#34;&gt;)&lt;/span&gt; support.&#xA;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;Press ENTER or type command to &lt;span style=&#34;color:#66d9ef&#34;&gt;continue&lt;/span&gt;&#xA;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
+    </item>
+    <item>
+      <title>Azure 的五十個小劇場...之 Azure ML SDK 版本檢查</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-25-aml-check-sdk-ver/</link>
+      <pubDate>Fri, 25 Nov 2022 08:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-25-aml-check-sdk-ver/</guid>
+      <description>&lt;p&gt;Azure ML SDK 兩個版本共存，就寫個檢查版號當作 Azure 學習筆記開頭吧。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Restart the blogging</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-20-restart-blogging/</link>
+      <pubDate>Sun, 20 Nov 2022 08:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-11/2022-11-20-restart-blogging/</guid>
+      <description>&lt;p&gt;提醒自己每一陣子就要寫點東西.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Running 2022-05-05</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-05/2022-05-05-running/</link>
+      <pubDate>Thu, 05 May 2022 08:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-05/2022-05-05-running/</guid>
+      <description>&lt;p&gt;好久沒烘豆。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Running 2022-05-01</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-05/2022-05-01-running/</link>
+      <pubDate>Sun, 01 May 2022 08:40:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-05/2022-05-01-running/</guid>
+      <description>&lt;p&gt;今天純當走路工賺錢。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Running 2022-04-30</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-04/2022-04-30-running/</link>
+      <pubDate>Sat, 30 Apr 2022 14:12:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-04/2022-04-30-running/</guid>
+      <description>&lt;p&gt;跑步完陪小哲打個球。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Running 2022-04-29</title>
+      <link>https://blog.jimmyliao.net/zh/article/2022/2022-04/2022-04-29-running/</link>
+      <pubDate>Fri, 29 Apr 2022 17:16:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2022/2022-04/2022-04-29-running/</guid>
+      <description>&lt;p&gt;今早跑完步趕回家開會，下午沒事再補一下 10k。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Amazon EC2 AMI Locator for Ubuntu</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-11/2021-11-16-ami-id-locate/</link>
+      <pubDate>Tue, 16 Nov 2021 22:10:36 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-11/2021-11-16-ami-id-locate/</guid>
+      <description>&lt;p&gt;今天在找對應的 Ubuntu 官方支援 EC2 的 AMI-ID，記錄一下找的方式。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Using Crane to Build Custom Image part 2: Update Keras version of TF 2.4.1 Notebook</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-11/2021-11-13-crane-tf241/</link>
+      <pubDate>Sat, 13 Nov 2021 23:30:28 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-11/2021-11-13-crane-tf241/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;中文版&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://jimmyliao.net/post/2021-11-12-crane-oneclick/&#34;&gt;前一篇&lt;/a&gt; 已經介紹如何設定好 Crane 並且成功驗證可以客製一個 Docker Image，這一篇會透過一個使用 PrimeHub 的實際案例：如何從原有的 TensorFlow &lt;a href=&#34;https://docs.primehub.io/docs/guide_manual/images-list&#34;&gt;2.4.1 Notebook Image&lt;/a&gt; (裡面包括 Keras 2.3.1)，更新 Keras 版本到較新的版本 &lt;a href=&#34;https://pypi.org/project/keras/2.4.3/&#34;&gt;2.4.3&lt;/a&gt;。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>HOWTO: connect to remote 1-click PrimeHub</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-24-primehub-oneclick/</link>
+      <pubDate>Fri, 24 Sep 2021 23:35:28 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-24-primehub-oneclick/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;How to connect to remote &lt;a href=&#34;https://one.primehub.io&#34;&gt;1-click PrimeHub&lt;/a&gt; instance&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>居家運動-深蹲&#43;棒式</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-11-plank/</link>
+      <pubDate>Sat, 11 Sep 2021 15:20:28 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-11-plank/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;看看用這種方式記錄的習慣，能維持多久&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Logitech M575 軌跡球滑鼠入手</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-07-m575/</link>
+      <pubDate>Tue, 07 Sep 2021 17:10:28 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-07-m575/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;用習慣中指＋無名指控制的軌跡球 (ELECOM DEFT PRO), 再用 M575 會有種錯亂感.&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;不過 M575 的靜音捲動超讚, 這才對嘛.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://blog.jimmyliao.net/images/2021-09-07-m575.jpeg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>如何連到遠端的 MicroK8s 並用 K9S monitoring</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-01-k9s-microk8s/</link>
+      <pubDate>Thu, 02 Sep 2021 22:47:55 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-09/2021-09-01-k9s-microk8s/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;如何連到遠端的 MicroK8s 並用 K9S 快快樂樂的管理 Kubernetes&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;p&gt;使用 kubectl command 管理 Kubernetes Cluter 為工程師基本技能，用久了自然而然就想找些更適合習慣 Terminal 操作但又想有點 hacky 的介面，從強者同事分享的工具集才發現根本是超讚的東西阿！&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Be Positive</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-08/2021-08-25-be-positive/</link>
+      <pubDate>Wed, 25 Aug 2021 22:10:53 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-08/2021-08-25-be-positive/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;最近累積不少事情，很多觀察到的人事物必須忍住不說，那就說說令人開心的部分好了。&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Postman</title>
+      <link>https://blog.jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</link>
+      <pubDate>Mon, 16 Aug 2021 13:05:26 +0800</pubDate>
+      <guid>https://blog.jimmyliao.net/zh/article/2021/2021-08/2021-08-16-postman/</guid>
+      <description>&lt;p&gt;好陣子沒下載 Postman 來用，登入後打後原本 Workspace，怎麼還沒點開，但都還記得裡面的 req/res payload 格式？！🤓 😏&#xA;(突然覺得 Postman AppIcon 好可愛)&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://assets.getpostman.com/common-share/postman-platform-for-api-development-social-card.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Post: &lt;a href=&#34;https://www.facebook.com/SJLiao/posts/10158361487413367&#34;&gt;https://www.facebook.com/SJLiao/posts/10158361487413367&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
