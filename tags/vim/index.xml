@@ -1,19 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>VIM on JimmyLiao</title>
-    <link>https://blog.jimmyliao.net/tags/vim/</link>
-    <description>Recent content in VIM on JimmyLiao</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Fri, 17 Sep 2021 20:05:28 +0800</lastBuildDate>
-    <atom:link href="https://blog.jimmyliao.net/tags/vim/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>VIM: indent for multiple lines or comment block</title>
-      <link>https://blog.jimmyliao.net/article/2021/2021-09/2021-09-17-vim-tip-01/</link>
-      <pubDate>Fri, 17 Sep 2021 20:05:28 +0800</pubDate>
-      <guid>https://blog.jimmyliao.net/article/2021/2021-09/2021-09-17-vim-tip-01/</guid>
-      <description>&lt;h3 id=&#34;indenting&#34;&gt;Indenting&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;On the first line you would like to mark to indent, enter to visual mode: (Press Ctrl+v)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Move cursor down to the last line for indent&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Press &lt;code&gt;&amp;gt;&lt;/code&gt; to indent&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://blog.jimmyliao.net/images/2021-09-17-01.gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;comment-block&#34;&gt;Comment Block&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;On the first line you would like to mark to indent, enter to visual mode: (Press Ctrl+v)&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Move cursor down to the last line for indent&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Press Shift+i, then Press &lt;code&gt;#&lt;/code&gt;&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://blog.jimmyliao.net/images/2021-09-17-02.gif&#34; alt=&#34;&#34;&gt;&lt;/p&gt;</description>
-    </item>
-  </channel>
-</rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>VIM on JimmyLiao</title><link>https://blog.jimmyliao.net/tags/vim/</link><description>Recent content in VIM on JimmyLiao</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 17 Sep 2021 20:05:28 +0800</lastBuildDate><atom:link href="https://blog.jimmyliao.net/tags/vim/index.xml" rel="self" type="application/rss+xml"/><item><title>VIM: indent for multiple lines or comment block</title><link>https://blog.jimmyliao.net/article/2021/2021-09/2021-09-17-vim-tip-01/</link><pubDate>Fri, 17 Sep 2021 20:05:28 +0800</pubDate><guid>https://blog.jimmyliao.net/article/2021/2021-09/2021-09-17-vim-tip-01/</guid><description>Indenting On the first line you would like to mark to indent, enter to visual mode: (Press Ctrl+v)
+Move cursor down to the last line for indent
+Press &amp;gt; to indent
+Comment Block On the first line you would like to mark to indent, enter to visual mode: (Press Ctrl+v)
+Move cursor down to the last line for indent
+Press Shift+i, then Press #</description></item></channel></rss>
