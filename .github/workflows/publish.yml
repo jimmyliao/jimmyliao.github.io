@@ -1,24 +1,35 @@
-name: Cloudflare Pages Build
+name: Build and Deploy to GitHub Pages
 
 on:
-  push:
-    branches:
-      - master
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: write
 
 jobs:
-  build:
-    runs-on: ubuntu-20.04
-    steps:
-      - uses: actions/checkout@v3
-        with:
-          submodules: true
-          fetch-depth: 0
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: true
+          fetch-depth: 0
 
-      - name: Setup Hugo (Optional - Cloudflare can handle this)
-        uses: peaceiris/actions-hugo@v2
-        with:
-          hugo-version: 'latest'
-          extended: true
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: 'latest'
+          extended: true
 
-      - name: Build (No need for explicit build here as Cloudflare will do it)
-        run: echo "Building handled by Cloudflare Pages"
+      - name: Build
+        run: hugo --minify
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./public
+          publish_branch: gh-pages
+          cname: blog.jimmyliao.net
