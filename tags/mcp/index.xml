@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>MCP on JimmyLiao</title><link>https://blog.jimmyliao.net/tags/mcp/</link><description>Recent content in MCP on JimmyLiao</description><generator>Hugo</generator><language>en</language><lastBuildDate>Fri, 11 Dec 2026 23:55:00 +0800</lastBuildDate><atom:link href="https://blog.jimmyliao.net/tags/mcp/index.xml" rel="self" type="application/rss+xml"/><item><title>Muse as Brain：薄大腦＋家裡電腦手腳的架構與 Token 經濟學</title><link>https://blog.jimmyliao.net/muse-as-brain-part-0/</link><pubDate>Fri, 11 Dec 2026 23:55:00 +0800</pubDate><guid>https://blog.jimmyliao.net/muse-as-brain-part-0/</guid><description>副標：為什麼把雲端 AI 助理維持在「薄協調層」，把寫碼、建置與真機 QA 交給加密內網後面的開發機手腳，能同時省下 Token 帳單、縮小憑證風險並跑通真實交付。
+發表平台：blog.jimmyliao.net（繁體中文正本）｜系列：Muse as Brain（Part 0／共 5 篇）｜英文版：dev.to (GDE)
+多數人導入 AI Agent 時，很容易走進兩個極端。
+第一種極端，是把幾 GB 的 Git repo、編譯工具鏈、測試環境和部署金鑰全塞進同一台雲端助理 VM——結果上下文越來越肥、記憶被 build log 稀釋，權限半徑也大到讓人睡不著覺。第二種極端，是在筆電上開五六個互不相通的終端機視窗，每天親自當「人肉複製貼上機」，把 A 視窗的規格貼給 B 視窗、再把測試結果口頭轉述回去。
+這幾個月的實戰裡，我們收斂出一套穩定可運作的架構：Muse as Brain。
+核心原則很簡單：讓個人助理（Muse）維持「薄大腦」——專注理解意圖、跨線記憶與人的拍板；把寫碼、跑測試、真機 QA 交給家裡或開發機上的「手腳」，兩端透過加密內網交換機（openab-sb）與授權閘門（Gateway）連接。這篇 Part 0 先把整體架構、單向門治理與 Token 經濟學一次講清楚。
+1. 核心架構：大腦要薄，手腳要壯 個人助理（Muse）最擅長的是把人的模糊需求轉成明確脈絡，並在多條工作線之間做對齊；叫它兼職當 Build Server 既浪費額度又不穩定。
+把 大腦 跟 手腳 拆開，直接解決了三個老大難問題：
+上下文不膨脹：程式碼、node_modules 與測試輸出全部留在開發機，Muse 只接收精簡的規格、狀態摘要與驗收證據。 縮小憑證爆炸半徑：協調者永遠不直接持有正式環境資料庫密碼或部署金鑰，敏感憑證鎖在手腳端或 egress proxy 層。 寫碼與驗收分離（Maker ≠ Grader）：不能讓同一隻 Agent 寫完程式又自己改考卷。執行手腳完成後，必須交給獨立的 @verifier 拿出可重現證據（測試數、真機畫面或終端輸出），才算完成（Review Proof, Not Code）。 2.</description></item></channel></rss>
