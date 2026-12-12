@@ -5,7 +5,7 @@ url: "/muse-as-brain-part-1/"
 slug: "muse-as-brain-part-1"
 description: "Google 的 agent CLI 很好裝，難的是決定它該住在哪一台機器——我們最後把 agy 放在家裡的 Linux 開發機，而不是 Muse 的 VM，理由是配額、記憶體與憑證半徑。"
 featured: false
-draft: true
+draft: false
 toc: true
 shareImage: "/images/muse-as-brain/part1-where-to-install-zh-4000.png"
 thumbnail: "/images/muse-as-brain/part1-where-to-install-zh-4000.png"
@@ -21,7 +21,7 @@ tags:
 
 **副標**：Google 的 agent CLI 很好裝，難的是決定它該住在哪一台機器——我們最後把 `agy` 放在家裡的 Linux 開發機，而不是 Muse 的 VM，理由不是效能信仰，而是配額、記憶體與憑證半徑。
 
-> **發表平台**：`blog.jimmyliao.net`（繁體中文正本）｜**系列**：Muse as Brain（Part 1／共 5 篇）｜**狀態**：完成稿（2026-12-11，待 Jimmy 審稿後發布）
+> **發表平台**：`blog.jimmyliao.net`（繁體中文正本）｜**系列**：Muse as Brain（Part 1／共 5 篇）
 
 ---
 
